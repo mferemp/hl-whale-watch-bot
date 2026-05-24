@@ -1,0 +1,18 @@
+{
+  "name": "hl-whale-watch-bot",
+  "version": "1.0.0",
+  "description": "Hyperliquid Whale Watch Discord Bot",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js",
+    "deploy-commands": "node deploy-commands.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "axios": "^1.6.0",
+    "dotenv": "^16.3.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
